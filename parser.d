@@ -1,3 +1,5 @@
+// Licensed under the EUPL
+
 import std.stdio;
 import std.random;
 import std.range;
@@ -460,7 +462,7 @@ writeln
 
 
 /*
-intermediate : prod_name = item item item ; prod_name = item item item .
+intermediate : prod_name = item... ; prod_name = item... .
 
 white space before and after : = ; and .
 every production must have a prod_name
